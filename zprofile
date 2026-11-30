@@ -102,6 +102,9 @@ if has bat; then
   export BAT_THEME='Visual Studio Dark+'
 fi
 
+# MordechaiHadad/bob: A version manager for neovim
+. "/home/henri/.local/share/bob/env/env.sh"
+
 # Sets env variables for Brew.
 if [[ -f /home/linuxbrew/.linuxbrew/bin/brew ]]; then
   eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
